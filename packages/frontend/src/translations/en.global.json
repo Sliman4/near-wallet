@@ -697,7 +697,8 @@
             "nearMobile": "A non-custodial wallet that is easy to use and well designed to manage your crypto wherever you go.",
             "bitte": "Smart, simple access to crypto on any blockchain. Powered by in-wallet AI agents.",
             "ethereum": "Use any of your favorite EVM wallets seamlessly with NEAR Protocol.",
-            "hot": "Telegram wallet with deep NEAR support, NEAR Launchpad, Liquid Staking and multichain bridge."
+            "hot": "Telegram wallet with deep NEAR support, NEAR Launchpad, Liquid Staking and multichain bridge.",
+            "intear": "Fast, secure, easy to use yet powerful wallet for NEAR."
         },
         "transfer": {
             "title": "You have accounts that need to be transferred",

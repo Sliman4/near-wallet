@@ -5,6 +5,7 @@ import BitteWalletIcon from '../../images/wallet-icons/bitte-wallet-icon.png';
 import EthWalletIcon from '../../images/wallet-icons/eth-wallet-icon.png';
 import HereWalletIcon from '../../images/wallet-icons/here-wallet-icon.png';
 import HotWalletIcon from '../../images/wallet-icons/hot-wallet-icon.png';
+import IntearWalletIcon from '../../images/wallet-icons/intear-wallet-icon.png';
 import MeteorWalletIcon from '../../images/wallet-icons/meteor-wallet-icon.png';
 import NearMobileIcon from '../../images/wallet-icons/near-mobile-icon.png';
 import NearWalletIcon from '../../images/wallet-icons/near-wallet-icon.png';
@@ -98,6 +99,27 @@ export function GuestLanding({ onTransfer }) {
                                 <h3>Hot Wallet</h3>
                                 <p>
                                     <Translate id="landing.wallet.hot" />
+                                </p>
+                            </SingleCard>
+                            <SingleCard
+                                href="https://wallet.intear.tech"
+                                target="_blank"
+                                onClick={() => {
+                                    recordWalletMigrationEvent('click', {
+                                        element: {
+                                            type: 'link',
+                                            description: 'Intear Wallet',
+                                        },
+                                    });
+                                }}
+                            >
+                                <img
+                                    src={IntearWalletIcon}
+                                    alt="intear-wallet-icon"
+                                />
+                                <h3>Intear Wallet</h3>
+                                <p>
+                                    <Translate id="landing.wallet.intear" />
                                 </p>
                             </SingleCard>
                             <SingleCard
